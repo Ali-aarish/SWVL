@@ -1,0 +1,11 @@
+// Booking endpoints — Demo
+const express = require("express");
+const router = express.Router();
+const bookingController = require("../controllers/bookingController");
+
+// GET  /api/bookings      → list bookings
+// POST /api/bookings      → book a seat on a route/trip
+router.get("/", bookingController.getBookings);
+router.post("/", bookingController.createBooking);
+
+module.exports = router;
